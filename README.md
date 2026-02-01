@@ -1,5 +1,7 @@
 # Transcendence
 
+Dedicated to [ncasteln](https://github.com/ncasteln) who taught me the way of life
+
 ## Contents
 
 1. [Project Overview](#1-project-overview)
